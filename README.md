@@ -14,12 +14,6 @@
 
 이전 커밋 기록은 각 저장소에 함께 옮겼습니다.
 
-## 이 저장소에 있는 자료
-
-| Directory | Contents |
-| --- | --- |
-| `programming/test/lv2` | Programmers Lv.2 풀이 노트북 |
-
 ## Data and model files
 
 원본 데이터셋, 제출 파일, 사전학습 가중치, 개인·대회 계정이 필요한 자료는 포함하지 않습니다. 각 저장소 README의 데이터 경로와 필요한 외부 의존성을 확인한 뒤 로컬에서 준비해야 합니다.
